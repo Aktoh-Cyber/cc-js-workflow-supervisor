@@ -1,0 +1,36 @@
+{
+  "name": "{{ cookiecutter.project_slug }}",
+  "version": "1.0.0",
+  "description": "{{ cookiecutter.description }}",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node test/test-workflow.js",
+    "format": "prettier --write \"src/**/*.js\"",
+    "lint": "eslint src/"
+  },
+  "dependencies": {
+    "@cloudflare/ai": "^1.0.50",
+    "@langchain/core": "^0.1.52",
+    "@langchain/cloudflare": "^0.0.3",
+    "langchain": "^0.1.30"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0",
+    "prettier": "^3.0.0",
+    "eslint": "^8.0.0"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "workflow",
+    "supervisor",
+    "multi-agent",
+    "orchestration",
+    "langchain",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT"
+}
